@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Missionary Preparation Checklist</title>
+<link rel="stylesheet" href="css/styles.css">
+
+<style>
+/* Modern styling for checklist */
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fa;
+    margin: 0;
+    padding: 0;
+}
+
+header.hero {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background: #e8e8e8;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #003366;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.checklist-section {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px 25px;
+    margin-bottom: 25px;
+}
+
+.checklist-section h2 {
+    color: #003366;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+ul.checklist-items {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul.checklist-items li {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+ul.checklist-items li:last-child {
+    border-bottom: none;
+}
+
+input[type="checkbox"] {
+    margin-right: 12px;
+    transform: scale(1.2);
+}
+
+label {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+small.quantity {
+    display: block;
+    font-size: 13px;
+    color: #666;
+    margin-top: 3px;
+}
+
+button#resetChecklist {
+    padding: 10px 25px;
+    background: #003366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+button#resetChecklist:hover {
+    background: #0055aa;
+}
+
+/* Gender toggle */
+.gender-select {
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.gender-select label {
+    margin-right: 20px;
+    font-size: 16px;
+}
+
+/* Progress bar */
+.progress-container {
+    background: #e0e0e0;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    height: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: #003366;
+    height: 100%;
+    width: 0%;
+    text-align: center;
+    color: white;
+    font-size: 12px;
+    line-height: 20px;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="hero">
+    <h1>Missionary Preparation Checklist</h1>
+    <p>Check off items as you prepare to serve.</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="missions.html">Mission Directory</a>
+    <a href="measurements.html">Clothing Guide</a>
+    <a href="checklist.html">Preparation Checklist</a>
+    <a href="spiritual.html">Spiritual Preparation</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+
+<main>
+
+<!-- Gender Toggle -->
+<section class="gender-select">
+    <label><input type="radio" name="genderChoice" value="elder" checked> Elder (Male)</label>
+    <label><input type="radio" name="genderChoice" value="sister"> Sister (Female)</label>
+</section>
+
+<!-- Elder Checklist -->
+<section class="checklist-section" id="elder-list">
+    <h2>Elder Packing Checklist</h2>
+    <div class="progress-container">
+        <div class="progress-bar" id="elder-progress">0%</div>
+    </div>
+    <ul class="checklist-items">
+        <li><input type="checkbox" id="elder_white_shirts"><label for="elder_white_shirts">White dress shirts <small class="quantity">(12)</small></label></li>
+        <li><input type="checkbox" id="elder_blue_shirts"><label for="elder_blue_shirts">Blue dress shirts <small class="quantity">(3–5)</small></label></li>
+        <li><input type="checkbox" id="elder_suits"><label for="elder_suits">Conservative suits <small class="quantity">(3)</small></label></li>
+        <li><input type="checkbox" id="elder_ties"><label for="elder_ties">Ties <small class="quantity">(6–8)</small></label></li>
+        <li><input type="checkbox" id="elder_slacks"><label for="elder_slacks">Dress slacks <small class="quantity">(4–6)</small></label></li>
+        <li><input type="checkbox" id="elder_shoes"><label for="elder_shoes">Professional dress shoes <small class="quantity">(1–2 pairs)</small></label></li>
+        <li><input type="checkbox" id="elder_socks"><label for="elder_socks">Conservative socks <small class="quantity">(10–15 pairs)</small></label></li>
+        <li><input type="checkbox" id="elder_belt"><label for="elder_belt">Professional belt <small class="quantity">(1–2)</small></label></li>
+        <li><input type="checkbox" id="elder_outerwear"><label for="elder_outerwear">Weather‑appropriate outerwear</label></li>
+        <li><input type="checkbox" id="elder_garments"><label for="elder_garments">Temple garments and underclothes</label></li>
+    </ul>
+</section>
+
+<!-- Sister Checklist -->
+<section class="checklist-section" id="sister-list" style="display:none;">
+    <h2>Sister Packing Checklist</h2>
+    <div class="progress-container">
+        <div class="progress-bar" id="sister-progress">0%</div>
+    </div>
+    <ul class="checklist-items">
+        <li><input type="checkbox" id="sister_dresses"><label for="sister_dresses">Modest dresses <small class="quantity">(8–12)</small></label></li>
+        <li><input type="checkbox" id="sister_skirts"><label for="sister_skirts">Modest skirts <small class="quantity">(4–6)</small></label></li>
+        <li><input type="checkbox" id="sister_blouses"><label for="sister_blouses">Blouses / modest tops <small class="quantity">(8–10)</small></label></li>
+        <li><input type="checkbox" id="sister_slacks"><label for="sister_slacks">Dress slacks (where permitted) <small class="quantity">(2–3)</small></label></li>
+        <li><input type="checkbox" id="sister_shoes"><label for="sister_shoes">Conservative dress shoes <small class="quantity">(1–2 pairs)</small></label></li>
+        <li><input type="checkbox" id="sister_socks"><label for="sister_socks">Socks / hosiery <small class="quantity">(10–15 pairs)</small></label></li>
+        <li><input type="checkbox" id="sister_outerwear"><label for="sister_outerwear">Weather‑appropriate outerwear</label></li>
+        <li><input type="checkbox" id="sister_garments"><label for="sister_garments">Temple garments and underclothes</label></li>
+        <li><input type="checkbox" id="sister_cardigans"><label for="sister_cardigans">Cardigans / blazers for layering <small class="quantity">(2–3)</small></label></li>
+    </ul>
+</section>
+
+<button id="resetChecklist">Reset Checklist</button>
+
+</main>
+
+<footer>
+<p>Called to Serve – Mission Preparation Project</p>
+</footer>
+
+<script>
+// Gender toggle
+const elderSection = document.getElementById('elder-list');
+const sisterSection = document.getElementById('sister-list');
+
+document.getElementsByName('genderChoice').forEach(radio => {
+    radio.addEventListener('change', () => {
+        if (radio.value === 'elder' && radio.checked) {
+            elderSection.style.display = '';
+            sisterSection.style.display = 'none';
+        }
+        if (radio.value === 'sister' && radio.checked) {
+            sisterSection.style.display = '';
+            elderSection.style.display = 'none';
+        }
+        updateProgressBars();
+    });
+});
+
+// Save checklist state locally & update progress
+const checklistItems = document.querySelectorAll('input[type="checkbox"]');
+const resetBtn = document.getElementById('resetChecklist');
+
+function updateProgressBars() {
+    // Elder
+    const elderChecked = elderSection.querySelectorAll('input[type="checkbox"]:checked').length;
+    const elderTotal = elderSection.querySelectorAll('input[type="checkbox"]').length;
+    const elderPercent = Math.round((elderChecked / elderTotal) * 100);
+    document.getElementById('elder-progress').style.width = elderPercent + '%';
+    document.getElementById('elder-progress').textContent = elderPercent + '%';
+
+    // Sister
+    const sisterChecked = sisterSection.querySelectorAll('input[type="checkbox"]:checked').length;
+    const sisterTotal = sisterSection.querySelectorAll('input[type="checkbox"]').length;
+    const sisterPercent = Math.round((sisterChecked / sisterTotal) * 100);
+    document.getElementById('sister-progress').style.width = sisterPercent + '%';
+    document.getElementById('sister-progress').textContent = sisterPercent + '%';
+}
+
+// Load saved states
+checklistItems.forEach(item => {
+    const saved = localStorage.getItem(item.id);
+    if (saved === "true") item.checked = true;
+
+    item.addEventListener('change', () => {
+        localStorage.setItem(item.id, item.checked);
+        updateProgressBars();
+    });
+});
+
+// Reset function
+resetBtn.addEventListener('click', () => {
+    checklistItems.forEach(item => {
+        item.checked = false;
+        localStorage.setItem(item.id, false);
+    });
+    updateProgressBars();
+});
+
+// Initialize progress on page load
+updateProgressBars();
+</script>
+
+</body>
+</html>

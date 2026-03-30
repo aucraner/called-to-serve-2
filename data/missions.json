@@ -1,0 +1,70 @@
+{
+  "missions": [
+    {"name":"Arizona Phoenix East Mission","country":"USA","language":"English","climate":"Warm","temperature":"60-110°F","notes":"Desert climate, very warm summers.","page":"missions/arizona-phoenix-east.html"},
+    {"name":"California Oceanside Mission","country":"USA","language":"English","climate":"Mediterranean","temperature":"50-85°F","notes":"Mild coastal weather.","page":"missions/california-oceanside.html"},
+    {"name":"California Ontario Mission","country":"USA","language":"English","climate":"Warm","temperature":"45-105°F","notes":"Hot summers inland.","page":"missions/california-ontario.html"},
+    {"name":"California Victorville Mission","country":"USA","language":"English","climate":"Arid","temperature":"40-100°F","notes":"Dry desert conditions.","page":"missions/california-victorville.html"},
+    {"name":"California Sacramento Mission","country":"USA","language":"English","climate":"Mediterranean","temperature":"40-100°F","notes":"Hot summers, mild winters.","page":"missions/california-sacramento.html"},
+    {"name":"California San Diego Mission","country":"USA","language":"English","climate":"Mediterranean","temperature":"55-80°F","notes":"Mild coastal climate.","page":"missions/california-san-diego.html"},
+
+    {"name":"Colorado Denver North Mission","country":"USA","language":"English","climate":"Continental","temperature":"20-90°F","notes":"Cold winters, warm summers.","page":"missions/colorado-denver-north.html"},
+    {"name":"Colorado Denver South Mission","country":"USA","language":"English","climate":"Continental","temperature":"20-90°F","notes":"Four seasons with mountain influence.","page":"missions/colorado-denver-south.html"},
+
+    {"name":"Florida Orlando Mission","country":"USA","language":"English","climate":"Subtropical","temperature":"50-95°F","notes":"High humidity and thunderstorms.","page":"missions/florida-orlando.html"},
+    {"name":"Florida Tampa Mission","country":"USA","language":"English","climate":"Subtropical","temperature":"55-95°F","notes":"Warm with frequent rain.","page":"missions/florida-tampa.html"},
+    {"name":"Florida Fort Lauderdale Mission","country":"USA","language":"English","climate":"Tropical","temperature":"60-95°F","notes":"Very humid year-round.","page":"missions/florida-fort-lauderdale.html"},
+
+    {"name":"Georgia Atlanta Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"30-95°F","notes":"Hot summers and mild winters.","page":"missions/georgia-atlanta.html"},
+
+    {"name":"Idaho Boise Mission","country":"USA","language":"English","climate":"Semi-arid","temperature":"25-95°F","notes":"Hot summers, cold winters.","page":"missions/idaho-boise.html"},
+    {"name":"Idaho Coeur dAlene Mission","country":"USA","language":"English","climate":"Mountain","temperature":"15-90°F","notes":"Cold winters with snow.","page":"missions/idaho-coeurdalene.html"},
+
+    {"name":"Illinois Chicago North Mission","country":"USA","language":"English","climate":"Continental","temperature":"10-90°F","notes":"Cold winters, humid summers.","page":"missions/illinois-chicago-north.html"},
+    {"name":"Illinois Chicago South Mission","country":"USA","language":"English","climate":"Continental","temperature":"10-90°F","notes":"Urban mission with harsh winters.","page":"missions/illinois-chicago-south.html"},
+
+    {"name":"Indiana Indianapolis Mission","country":"USA","language":"English","climate":"Continental","temperature":"20-90°F","notes":"Four seasons.","page":"missions/indiana-indianapolis.html"},
+    {"name":"Indiana Fort Wayne Mission","country":"USA","language":"English","climate":"Continental","temperature":"15-90°F","notes":"Cold winters and humid summers.","page":"missions/indiana-fort-wayne.html"},
+
+    {"name":"Kentucky Louisville Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"25-95°F","notes":"Warm summers and mild winters.","page":"missions/kentucky-louisville.html"},
+
+    {"name":"Louisiana Baton Rouge Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"45-100°F","notes":"Very humid climate.","page":"missions/louisiana-baton-rouge.html"},
+
+    {"name":"Michigan Detroit Mission","country":"USA","language":"English","climate":"Continental","temperature":"10-85°F","notes":"Cold snowy winters.","page":"missions/michigan-detroit.html"},
+
+    {"name":"Minnesota Minneapolis Mission","country":"USA","language":"English","climate":"Continental","temperature":"-10-85°F","notes":"Extremely cold winters.","page":"missions/minnesota-minneapolis.html"},
+
+    {"name":"Mississippi Jackson Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"40-95°F","notes":"Hot and humid.","page":"missions/mississippi-jackson.html"},
+
+    {"name":"Missouri Kansas City Mission","country":"USA","language":"English","climate":"Continental","temperature":"10-95°F","notes":"Hot summers, cold winters.","page":"missions/missouri-kansas-city.html"},
+    {"name":"Missouri St Louis Mission","country":"USA","language":"English","climate":"Continental","temperature":"15-95°F","notes":"Humid summers.","page":"missions/missouri-st-louis.html"},
+
+    {"name":"Nevada Las Vegas Mission","country":"USA","language":"English","climate":"Desert","temperature":"40-115°F","notes":"Extremely hot summers.","page":"missions/nevada-las-vegas.html"},
+
+    {"name":"New York New York Mission","country":"USA","language":"English","climate":"Continental","temperature":"15-85°F","notes":"Urban mission environment.","page":"missions/new-york-new-york.html"},
+
+    {"name":"North Carolina Raleigh Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"30-95°F","notes":"Warm with occasional snow.","page":"missions/north-carolina-raleigh.html"},
+
+    {"name":"Ohio Columbus Mission","country":"USA","language":"English","climate":"Continental","temperature":"10-90°F","notes":"Four distinct seasons.","page":"missions/ohio-columbus.html"},
+    {"name":"Ohio Cleveland Mission","country":"USA","language":"English","climate":"Continental","temperature":"10-85°F","notes":"Lake-effect snow in winter.","page":"missions/ohio-cleveland.html"},
+
+    {"name":"Oklahoma Tulsa Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"20-100°F","notes":"Hot summers.","page":"missions/oklahoma-tulsa.html"},
+
+    {"name":"Oregon Portland Mission","country":"USA","language":"English","climate":"Marine","temperature":"35-80°F","notes":"Cool and rainy climate.","page":"missions/oregon-portland.html"},
+
+    {"name":"Pennsylvania Philadelphia Mission","country":"USA","language":"English","climate":"Continental","temperature":"10-90°F","notes":"Historic eastern cities.","page":"missions/pennsylvania-philadelphia.html"},
+    {"name":"Pennsylvania Pittsburgh Mission","country":"USA","language":"English","climate":"Continental","temperature":"15-85°F","notes":"Hilly terrain and snowy winters.","page":"missions/pennsylvania-pittsburgh.html"},
+
+    {"name":"Texas Dallas North Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"30-105°F","notes":"Very hot summers.","page":"missions/texas-dallas-north.html"},
+    {"name":"Texas Houston North Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"45-100°F","notes":"Very humid climate.","page":"missions/texas-houston-north.html"},
+    {"name":"Texas San Antonio South Mission","country":"USA","language":"English","climate":"Subtropical","temperature":"40-105°F","notes":"Hot with mild winters.","page":"missions/texas-san-antonio-south.html"},
+
+    {"name":"Virginia Norfolk Mission","country":"USA","language":"English","climate":"Humid subtropical","temperature":"30-95°F","notes":"Coastal humidity.","page":"missions/virginia-norfolk.html"},
+
+    {"name":"Washington Seattle Mission","country":"USA","language":"English","climate":"Marine","temperature":"35-80°F","notes":"Rainy climate.","page":"missions/washington-seattle.html"},
+    {"name":"Washington Spokane Mission","country":"USA","language":"English","climate":"Continental","temperature":"20-90°F","notes":"Cold winters and warm summers.","page":"missions/washington-spokane.html"},
+
+    {"name":"Wisconsin Milwaukee Mission","country":"USA","language":"English","climate":"Continental","temperature":"10-85°F","notes":"Cold snowy winters.","page":"missions/wisconsin-milwaukee.html"},
+
+    {"name":"Wyoming Cheyenne Mission","country":"USA","language":"English","climate":"Semi-arid","temperature":"10-90°F","notes":"Windy with cold winters.","page":"missions/wyoming-cheyenne.html"}
+  ]
+}

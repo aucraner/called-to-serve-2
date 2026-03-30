@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Called to Serve</title>
+<link rel="stylesheet" href="css/styles.css">
+<style>
+/* Quick layout fixes for homepage cards */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+}
+
+header.hero {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #e6e6e6;
+    padding: 10px;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #003366;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    width: 250px; /* fixed width for consistency */
+    flex: 1 1 250px; /* allow wrapping */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-height: 400px; /* limit height */
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    flex-grow: 1;
+}
+
+.card a {
+    margin-top: 10px;
+    display: inline-block;
+    padding: 8px 15px;
+    background: #003366;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.card a:hover {
+    background: #0055aa;
+}
+
+/* Purpose card styling */
+.card-purpose {
+    background: #e6f0ff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.card-purpose h2 {
+    margin-top: 0;
+}
+
+.card-purpose p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+<h1>Called to Serve</h1>
+<p>Helping missionaries prepare spiritually, mentally, and physically for their service.</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="missions.html">Mission Directory</a>
+<a href="measurements.html">Clothing Guide</a>
+<a href="checklist.html">Preparation Checklist</a>
+<a href="spiritual.html">Spiritual Preparation</a>
+<a href="faq.html">FAQ</a>
+</nav>
+
+<main>
+
+<!-- Missionary Purpose -->
+<section class="card-purpose">
+<h2>The Missionary Purpose</h2>
+<p>Invite others to come unto Christ by helping them receive the restored gospel through faith in Jesus Christ, repentance, baptism, receiving the gift of the Holy Ghost, and enduring to the end.</p>
+</section>
+
+<!-- Features / Cards -->
+<section class="features">
+
+<div class="card">
+<h3>Mission Directory</h3>
+<p>Learn about your mission, its climate, languages, and leadership. Hear from missionaries currently serving there.</p>
+<a href="missions.html">Explore Missions</a>
+</div>
+
+<div class="card">
+<h3>Clothing Guide</h3>
+<p>Understand how to measure yourself and choose clothing that fits well and works in your mission environment.</p>
+<a href="measurements.html">Clothing Guide</a>
+</div>
+
+<div class="card">
+<h3>Preparation Checklist</h3>
+<p>Follow a checklist to ensure everything is prepared before entering the Missionary Training Center.</p>
+<a href="checklist.html">View Checklist</a>
+</div>
+
+<div class="card">
+<h3>Spiritual Preparation</h3>
+<p>Strengthen your mind and heart before your mission. Learn about missionary service, scripture study, and Preach My Gospel.</p>
+<a href="spiritual.html">Go to Spiritual Preparation</a>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<p>Called to Serve – Mission Preparation Project</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clothing Preparation Guide</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="hero">
+<h1>Clothing Preparation Guide</h1>
+<p>Learn Church standards, recommended shopping, and find your correct sizes.</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="missions.html">Mission Directory</a>
+<a href="measurements.html">Clothing Guide</a>
+<a href="checklist.html">Preparation Checklist</a>
+<a href="faq.html">FAQ</a>
+</nav>
+
+<main>
+
+<!-- 1. Church Standards -->
+<section class="church-standards">
+<h2>Church Standards for Dress and Appearance</h2>
+
+<p>Before choosing clothing, review the official Church guidance here: 
+<a href="https://www.churchofjesuschrist.org/study/manual/m missionary-handbook/missionary-dress-and-appearance?lang=eng" target="_blank">Official Missionary Dress and Appearance Standards</a>
+</p>
+
+<p><strong>General Guidelines:</strong></p>
+<ul>
+<li>Clean, neat, modest clothing at all times.</li>
+<li>Men: dress shirts, ties, slacks; hair neat and off the collar.</li>
+<li>Women: modest dresses or skirts; skirts should be knee-length or longer.</li>
+<li>Minimal jewelry and makeup; avoid distracting accessories.</li>
+<li>Maintain personal grooming and hygiene to reflect a professional missionary appearance.</li>
+</ul>
+
+<p>These standards apply to all missionary work around the world.</p>
+</section>
+
+<!-- 2. Recommended Shopping Links -->
+<section class="shopping-links">
+<h2>Recommended Clothing Resources</h2>
+
+<h3>Sisters</h3>
+<ul>
+<li><a href="https://www.modestclothing.com" target="_blank">ModestClothing.com</a></li>
+<li><a href="https://www.everlane.com" target="_blank">Everlane Dresses</a></li>
+<li><a href="https://www.landsend.com" target="_blank">Lands’ End</a></li>
+</ul>
+
+<h3>Elders</h3>
+<ul>
+<li><a href="https://www.macys.com" target="_blank">Men’s Dress Shirts – Macy’s</a></li>
+<li><a href="https://www.brooksbrothers.com" target="_blank">Brooks Brothers</a></li>
+<li><a href="https://www.jcpenney.com" target="_blank">JCPenney Men’s Slacks</a></li>
+</ul>
+<p>Use these as suggestions. Always follow the Church standards for color, fit, and modesty.</p>
+</section>
+
+<!-- 3. Mission-Specific Clothing Advice -->
+<section class="mission-clothing-advice">
+<h2>Mission-Specific Clothing Recommendations</h2>
+
+<p>Select your mission climate in the measurement tool below to get size and fabric recommendations. Here are general tips for different climates:</p>
+
+<ul>
+<li><strong>Hot/Tropical Missions:</strong> Lightweight, breathable fabrics. Cotton or linen shirts and dresses are recommended. Avoid heavy fabrics or multiple layers. Light colors are preferred to reflect sunlight.</li>
+
+<li><strong>Temperate Missions:</strong> Standard fabrics such as cotton blends work well. Prepare for occasional layering, especially for spring and fall months.</li>
+
+<li><strong>Cold Missions:</strong> Layering is key. Include dress shirts, slacks, sweaters, light jackets, and a heavier coat for winter months. Thermal underlayers are recommended for extremely cold climates.</li>
+</ul>
+
+<p>Following these guidelines along with Church standards will help you dress appropriately and comfortably for your mission.</p>
+</section>
+
+<label for="mission">Mission:</label>
+<select id="mission">
+    <option value="">--Select your mission--</option>
+</select>
+
+<!-- 3. Measurement Tool -->
+<section class="measurement-tool">
+
+<h2>Enter Your Measurements</h2>
+
+<form id="measurement-form">
+
+<label for="gender">Gender:</label>
+<select id="gender" required>
+<option value="male">Male (Elder)</option>
+<option value="female">Female (Sister)</option>
+</select>
+
+<label for="height">Height (inches):</label>
+<input type="number" id="height" required>
+
+<label for="chest">Chest (inches):</label>
+<input type="number" id="chest" required>
+
+<label for="waist">Waist (inches):</label>
+<input type="number" id="waist" required>
+
+<label for="sleeve">Sleeve Length (inches):</label>
+<input type="number" id="sleeve" required>
+
+<label for="inseam">Inseam (inches):</label>
+<input type="number" id="inseam" required>
+
+<label for="climate">Mission Climate:</label>
+<select id="climate">
+<option value="cold">Cold</option>
+<option value="temperate">Temperate</option>
+<option value="hot">Hot</option>
+</select>
+
+<button type="submit">Get Recommendations</button>
+
+</form>
+
+<div id="results" class="results"></div>
+
+</section>
+
+</main>
+
+<footer>
+<p>Called to Serve – Mission Preparation Project</p>
+</footer>
+
+<script src="js/measurements.js"></script>
+</body>
+</html>

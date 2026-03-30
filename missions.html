@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF‑8">
+<meta name="viewport" content="width=device‑width, initial‑scale=1.0">
+<title>Mission Directory</title>
+<link rel="stylesheet" href="css/styles.css">
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+<script
+src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+
+<section class="mission-map-section">
+
+<h2>Mission Map</h2>
+
+<div id="missionMap"></div>
+
+</section>
+
+<style>
+/* Modern grid for missions */
+#mission-list {
+    display: grid;
+    grid-gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    margin-top: 20px;
+}
+
+.mission-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    transition: transform 0.2s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-5px);
+}
+
+.mission-card h3 {
+    margin-top: 0;
+    color: #003366;
+}
+
+.mission-card p {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #444;
+}
+
+.mission-card .mission‑info {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #555;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="hero">
+    <h1>Mission Directory</h1>
+    <p>Explore missions across the United States.</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="missions.html">Mission Directory</a>
+    <a href="measurements.html">Clothing Guide</a>
+    <a href="checklist.html">Preparation Checklist</a>
+    <a href="spiritual.html">Spiritual Preparation</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+
+<main>
+
+<input type="text" id="search" placeholder="Search mission by name or state..." style="width:100%; padding:12px; border-radius:6px; border:1px solid #ccc; margin-top:15px;">
+
+<div id="mission-list"></div>
+
+</main>
+
+<footer>
+<p>Called to Serve – Mission Preparation Project</p>
+</footer>
+
+<script src="js/missions.js"></script>
+</body>
+
+</html>
+
+<input type="text" id="missionSearch" placeholder="Search missions..." onkeyup="searchMissions()">
+
+<select id="climateFilter" onchange="filterClimate()">
+<option value="all">All Climates</option>
+<option value="warm">Warm</option>
+<option value="humid">Humid</option>
+<option value="marine">Marine</option>
+<option value="continental">Continental</option>
+<option value="desert">Desert</option>
+</select>
+
+<div id="missionContainer" class="mission-grid"></div>
+
+<script src="js/mission-map.js"></script>
